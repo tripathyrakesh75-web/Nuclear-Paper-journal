@@ -1,0 +1,5 @@
+numpy
+scipy
+scikit-learn
+matplotlib
+# Versions used for the reported results are listed in README.md, section 3.
